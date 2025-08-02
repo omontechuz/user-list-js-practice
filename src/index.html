@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>HTML + CSS + JS</title>
+</head>
+
+<body class="container">
+  <div class="header_title">
+    <h2>User list</h1>
+      <button onclick="openModalCreate()" class="create_btn">Create new user</button>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>id</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Gender</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+    </tbody>
+  </table>
+  <div class="pagination">
+    
+  </div>
+  <div class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button onclick="closeModal()" class="modal-header__close">
+          <svg width="20px" height="20px" viewBox="-0.5 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 21.32L21 3.32001" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M3 3.32001L21 21.32" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+
+      </div>
+      <div class="modal-body">
+        <h3>Options</h3>
+        <div class="button_list">
+          <button class="update_btn">Update</button>
+          <button class="delete_btn">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-upd hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button onclick="updModalClose()" class="modal-header__close">
+          <svg width="20px" height="20px" viewBox="-0.5 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 21.32L21 3.32001" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M3 3.32001L21 21.32" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+
+      </div>
+      <div class="modal-body">
+        <h3>Update</h3>
+        <input class="name_input" type="text" placeholder="Name">
+        <button class="submit_btn">Update</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-create hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button onclick="closeModalCreate()" class="modal-header__close">
+          <svg width="20px" height="20px" viewBox="-0.5 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 21.32L21 3.32001" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M3 3.32001L21 21.32" stroke="#000000" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+
+      </div>
+      <div class="modal-body">
+        <h3>Create</h3>
+        <input class="firstName_input" type="text" placeholder="Name">
+        <input class="email_input" type="email" placeholder="Email">
+        <select name="gender" id="gender">
+          <option value="male">Male</option>
+          <option value="famale">Famale</option>
+        </select>
+        <button class="create_btn_submit">Create</button>
+      </div>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
